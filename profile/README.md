@@ -5,8 +5,8 @@
 <h1 align="center">Pavii</h1>
 
 <p align="center">
-  <b>Protect your AI agents. Build your best AI.</b><br>
-  The interoperability layer for your AI.
+  <b>Build your best AI.</b><br>
+  The interoperability layer and RL pipelines for your own AI models, in your own cloud.
 </p>
 
 <p align="center">
